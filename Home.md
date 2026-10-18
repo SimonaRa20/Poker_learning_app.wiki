@@ -40,7 +40,7 @@ Enter cards manually during a live game and instantly determine:
 * winner,
 * hand strength,
 * poker combinations.
-<img width="1902" height="900" alt="image" src="https://github.com/user-attachments/assets/e2316dbc-35ec-4606-ba1a-e3466a447182" />
+<img width="1902" height="600" alt="image" src="https://github.com/user-attachments/assets/e2316dbc-35ec-4606-ba1a-e3466a447182" />
 
 No backend required — all calculations are performed locally inside the app.
 
